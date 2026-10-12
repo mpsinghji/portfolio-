@@ -393,7 +393,7 @@ function App() {
         title: 'SecureShare',
         link: 'https://mpji-secureshare.vercel.app/',
         github: 'https://github.com/mpsinghji/SecureShare',
-        img: 'https://i.postimg.cc/tR3r16R6/secureshare.png',
+        img: 'https://i.postimg.cc/s2gLggr7/secureshare.png',
         tag: 'Document Security / Cloud',
         badge: 'Enterprise SaaS',
         category: 'web',
